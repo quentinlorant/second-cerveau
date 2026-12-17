@@ -1,0 +1,22 @@
+# Réglages propres à un vault ou à un poste
+.obsidian/
+.claude/
+.stfolder/
+.stversions/
+.trash/
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Fichiers générés par Python
+__pycache__/
+*.pyc
+.venv/
+
+# Éditeurs / système
+.vscode/
+.idea/
+*.swp
+.DS_Store
