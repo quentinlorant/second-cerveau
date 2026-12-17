@@ -1,0 +1,24 @@
+name: Contrôle
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Lancer les tests
+        run: python3 -m unittest discover -s outils/tests -v
+
+      - name: Contrôler les exemples
+        run: python3 outils/controle.py exemples
