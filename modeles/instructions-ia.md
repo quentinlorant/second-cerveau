@@ -37,6 +37,7 @@ Base de connaissances technique personnelle, en français. Aucun contenu lié à
 - Fichier sans dépôt : le copier en entier dans un bloc de code.
 - Réglage fait dans une interface : noter où cliquer et quelle valeur.
 - Mot de passe, clé, token, sujet de notification : jamais, seulement l'endroit où il est rangé.
+- Gros fichier (vidéo, ISO, archive) : hors du vault, sur un stockage à part ; la note indique son emplacement.
 
 ## Source unique
 - Toute information durable va dans le vault, pas seulement dans la mémoire de l'IA.

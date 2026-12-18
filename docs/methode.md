@@ -84,6 +84,7 @@ Les sections sont toujours dans le même ordre, et seulement si elles servent :
 | Fichier sans dépôt | le fichier complet, dans un bloc de code |
 | Réglage fait dans une interface | où cliquer, et quelle valeur |
 | Mot de passe, clé, token, sujet de notification | l'endroit où il est rangé, **jamais la valeur** |
+| Gros fichier (vidéo, ISO, archive) | son emplacement, hors du vault ; le fichier n'y entre pas |
 
 Le code fait foi : si une note et un dépôt se contredisent, la note est corrigée.
 
